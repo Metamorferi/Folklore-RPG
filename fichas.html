@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folklore | Fichas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inner-page">
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+    <span></span><span></span><span></span>
+  </button>
+  <aside class="side-menu" id="sideMenu">
+    <div class="menu-inner">
+      <p class="menu-kicker">Grimório de navegação</p>
+      <h2>Folklore</h2>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="sistema.html">Sistema Folklore</a>
+        <a href="historias.html">Histórias</a>
+        <a href="dados.html">Rolagem de Dados</a>
+      </nav>
+      <div class="menu-runes"></div>
+    </div>
+  </aside>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="page-shell page-wide">
+    <header class="page-header parchment-card">
+      <p class="eyebrow">Organizador de personagem</p>
+      <h1>Ficha de Personagem</h1>
+      <p>Os dados digitados são salvos localmente no navegador. É a velha magia do <code>localStorage</code>, simples e eficiente.</p>
+    </header>
+
+    <section class="sheet parchment-card" id="characterSheet">
+      <div class="sheet-header">
+        <label class="name-field">
+          <span>Nome</span>
+          <input type="text" id="characterName" placeholder="Digite o nome do personagem" />
+        </label>
+      </div>
+
+      <div class="sheet-main-grid">
+        <section class="attributes-panel">
+          <h2>Atributos</h2>
+          <div id="attributesList"></div>
+        </section>
+
+        <section class="traits-panel">
+          <h2>Minhas Características</h2>
+          <textarea id="characterTraits" placeholder="Características físicas, emocionais, manias, origens, marcas, jeitos de falar..."></textarea>
+        </section>
+
+        <section class="inventory-panel">
+          <h2>Inventário</h2>
+          <textarea id="characterInventory" placeholder="Itens, relíquias, poções, armas, objetos ritualísticos..."></textarea>
+        </section>
+
+        <section class="avatar-panel">
+          <h2>Equipamentos</h2>
+          <div class="avatar-board">
+            <div class="avatar-placeholder">
+              <div class="avatar-figure"></div>
+            </div>
+            <div class="orbit-input orbit-1"><input type="number" min="0" max="99" data-orbit="0" placeholder="0" /></div>
+            <div class="orbit-input orbit-2"><input type="number" min="0" max="99" data-orbit="1" placeholder="0" /></div>
+            <div class="orbit-input orbit-3"><input type="number" min="0" max="99" data-orbit="2" placeholder="0" /></div>
+            <div class="orbit-input orbit-4"><input type="number" min="0" max="99" data-orbit="3" placeholder="0" /></div>
+            <div class="orbit-input orbit-5"><input type="number" min="0" max="99" data-orbit="4" placeholder="0" /></div>
+          </div>
+          <label class="spiritual-field">
+            <span>Evolução Espiritual</span>
+            <input type="range" id="spiritualEvolution" min="0" max="12" value="0" />
+            <strong id="spiritualValue">0/12</strong>
+          </label>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

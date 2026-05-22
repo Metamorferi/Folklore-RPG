@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folklore | Início</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="home-page">
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <aside class="side-menu" id="sideMenu">
+    <div class="menu-inner">
+      <p class="menu-kicker">Grimório de navegação</p>
+      <h2>Folklore</h2>
+      <nav>
+        <a href="sistema.html">Sistema Folklore</a>
+        <a href="historias.html">Histórias</a>
+        <a href="fichas.html">Fichas</a>
+        <a href="dados.html">Rolagem de Dados</a>
+      </nav>
+      <div class="menu-runes"></div>
+    </div>
+  </aside>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="hero-layout">
+    <section class="hero-copy parchment-card">
+      <p class="eyebrow">Sistema de RPG inspirado no folclore e na mitologia brasileira</p>
+      <h1>Folklore</h1>
+      <p class="lead">
+        Um universo de mata fechada, encantados, ancestralidade e histórias vivas.
+        Este protótipo foi construído para apresentar o sistema, organizar fichas,
+        visualizar histórias e rolar dados em uma interface com alma de grimório.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="sistema.html">Ler o sistema</a>
+        <a class="btn btn-secondary" href="fichas.html">Abrir fichas</a>
+      </div>
+      <div class="hero-tags">
+        <span>Fantasia brasileira</span>
+        <span>Natureza</span>
+        <span>RPG</span>
+        <span>Ancestralidade</span>
+      </div>
+    </section>
+
+    <section class="hero-art parchment-frame">
+      <div class="art-placeholder">
+        <span>Placeholder para arte principal do universo Folklore</span>
+      </div>
+    </section>
+  </main>
+
+  <section class="home-showcase">
+    <article class="showcase-card">
+      <h3>Paleta visual</h3>
+      <p>Verdes profundos, marrons terrosos, dourado envelhecido e laranja ritual.</p>
+      <div class="palette-row">
+        <span style="background:#37330C"></span>
+        <span style="background:#4E4C12"></span>
+        <span style="background:#6F7A31"></span>
+        <span style="background:#97933B"></span>
+        <span style="background:#A6AE34"></span>
+        <span style="background:#4C3D19"></span>
+        <span style="background:#354024"></span>
+        <span style="background:#CFBB99"></span>
+      </div>
+    </article>
+
+    <article class="showcase-card">
+      <h3>Referências gráficas</h3>
+      <p>Runas, padrões indígenas, textura de papel e estrutura de livro antigo.</p>
+      <div class="reference-mini-grid">
+        <img src="assets/folklore-alphabet.jpeg" alt="Referência de alfabeto estilizado" />
+        <img src="assets/runes-pattern.jpeg" alt="Referência de símbolos gráficos" />
+      </div>
+    </article>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

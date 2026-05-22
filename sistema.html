@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folklore | Sistema</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inner-page">
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+    <span></span><span></span><span></span>
+  </button>
+  <aside class="side-menu" id="sideMenu">
+    <div class="menu-inner">
+      <p class="menu-kicker">Grimório de navegação</p>
+      <h2>Folklore</h2>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="historias.html">Histórias</a>
+        <a href="fichas.html">Fichas</a>
+        <a href="dados.html">Rolagem de Dados</a>
+      </nav>
+      <div class="menu-runes"></div>
+    </div>
+  </aside>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="page-shell page-wide">
+    <header class="page-header parchment-card">
+      <p class="eyebrow">Sistema principal</p>
+      <h1>Livro de Regras</h1>
+      <p>Substitua o arquivo <code>docs/sistema-folklore.pdf</code> pelo PDF final do projeto. O visualizador abaixo já está preparado para receber a troca sem chilique tecnológico.</p>
+    </header>
+
+    <section class="pdf-toolbar parchment-card">
+      <div>
+        <strong>Arquivo atual:</strong> sistema-folklore.pdf
+      </div>
+      <div class="toolbar-actions">
+        <button class="btn btn-secondary" id="zoomOut">- Zoom</button>
+        <button class="btn btn-secondary" id="zoomIn">+ Zoom</button>
+        <a class="btn btn-primary" href="docs/sistema-folklore.pdf" target="_blank" rel="noopener noreferrer">Abrir em nova aba</a>
+      </div>
+    </section>
+
+    <section class="pdf-shell book-frame">
+      <div class="pdf-wrapper" id="pdfWrapper">
+        <iframe id="systemPdf" src="docs/sistema-folklore.pdf#toolbar=1&navpanes=0&scrollbar=1" title="PDF do sistema Folklore"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

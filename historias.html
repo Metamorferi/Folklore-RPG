@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folklore | Histórias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inner-page">
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+    <span></span><span></span><span></span>
+  </button>
+  <aside class="side-menu" id="sideMenu">
+    <div class="menu-inner">
+      <p class="menu-kicker">Grimório de navegação</p>
+      <h2>Folklore</h2>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="sistema.html">Sistema Folklore</a>
+        <a href="fichas.html">Fichas</a>
+        <a href="dados.html">Rolagem de Dados</a>
+      </nav>
+      <div class="menu-runes"></div>
+    </div>
+  </aside>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="page-shell">
+    <header class="page-header parchment-card">
+      <p class="eyebrow">Biblioteca de narrativas</p>
+      <h1>Histórias</h1>
+      <p>Layout em grade para organizar contos, campanhas e documentos narrativos. Você pode adicionar mais histórias editando o array <code>storiesData</code> no <code>app.js</code>.</p>
+    </header>
+
+    <section class="stories-grid" id="storiesGrid"></section>
+  </main>
+
+  <div class="story-modal" id="storyModal" aria-hidden="true">
+    <div class="story-modal-content book-frame">
+      <button class="modal-close" id="closeStoryModal" aria-label="Fechar modal">×</button>
+      <div class="story-modal-header parchment-card">
+        <h2 id="storyModalTitle">História</h2>
+        <a id="storyModalLink" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+      </div>
+      <iframe id="storyModalFrame" src="" title="Visualização da história"></iframe>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

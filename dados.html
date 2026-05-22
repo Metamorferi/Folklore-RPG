@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folklore | Rolagem de Dados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inner-page">
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+    <span></span><span></span><span></span>
+  </button>
+  <aside class="side-menu" id="sideMenu">
+    <div class="menu-inner">
+      <p class="menu-kicker">Grimório de navegação</p>
+      <h2>Folklore</h2>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="sistema.html">Sistema Folklore</a>
+        <a href="historias.html">Histórias</a>
+        <a href="fichas.html">Fichas</a>
+      </nav>
+      <div class="menu-runes"></div>
+    </div>
+  </aside>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="page-shell">
+    <header class="page-header parchment-card">
+      <p class="eyebrow">Ferramenta de sessão</p>
+      <h1>Rolagem de Dados</h1>
+      <p>Escolha um dado, clique e deixe o acaso fazer aquele teatrinho dramático que todo RPG merece.</p>
+    </header>
+
+    <section class="dice-grid">
+      <button class="dice-card" data-sides="20">
+        <div class="dice-shape d20">20</div>
+        <h2>D20</h2>
+        <p>Testes gerais, combate, caos controlado.</p>
+        <strong class="dice-result">–</strong>
+      </button>
+
+      <button class="dice-card" data-sides="6">
+        <div class="dice-shape d6">6</div>
+        <h2>D6</h2>
+        <p>Dano, recursos, pequenas desgraças elegantes.</p>
+        <strong class="dice-result">–</strong>
+      </button>
+
+      <button class="dice-card" data-sides="4">
+        <div class="dice-shape d4">4</div>
+        <h2>D4</h2>
+        <p>Efeitos rápidos, ajustes finos e espinhos místicos.</p>
+        <strong class="dice-result">–</strong>
+      </button>
+    </section>
+
+    <section class="history-panel parchment-card">
+      <h2>Últimos 5 resultados</h2>
+      <ul id="diceHistory"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
